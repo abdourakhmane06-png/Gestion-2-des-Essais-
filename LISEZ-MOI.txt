@@ -1,0 +1,23 @@
+GESTION DES ESSAIS — VERSION PWA
+
+Fichiers :
+- index.html : application
+- manifest.webmanifest : paramètres d'installation PWA
+- service-worker.js : cache hors connexion
+- icons/ : icônes de l'application
+
+INSTALLATION / DÉPLOIEMENT
+1. Décompressez le ZIP.
+2. Importez tous les fichiers et le dossier icons dans un projet GitHub.
+3. Déployez le projet sur Vercel (ou un autre hébergement HTTPS).
+4. Ouvrez l'adresse HTTPS avec Chrome sur Android.
+5. Attendez le premier chargement complet, puis utilisez le menu Chrome > Installer l'application
+   (ou Ajouter à l'écran d'accueil selon la version de Chrome).
+
+IMPORTANT
+- Les données et essais restent enregistrés dans le stockage local du navigateur/appareil.
+- Utilisez régulièrement « Exporter la sauvegarde » pour transférer vos données ou éviter leur perte.
+- Le mode hors connexion fonctionne après le premier chargement complet en ligne.
+- Les PDF utilisent jsPDF depuis cdnjs : ouvrez l'application une première fois avec Internet
+  pour permettre au navigateur/service worker de mettre cette bibliothèque en cache.
+- Un hébergement HTTPS est nécessaire pour l'installation PWA et le service worker.
